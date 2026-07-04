@@ -1,0 +1,8 @@
+{
+  "total_gl_entries": 300,
+  "fully_matched": 246,
+  "amount_mismatches": 37,
+  "no_bank_match": 17,
+  "unrecorded_bank_txns": 12,
+  "match_rate_pct": 82.0
+}

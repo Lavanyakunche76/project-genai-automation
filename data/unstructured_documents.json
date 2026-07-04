@@ -1,0 +1,842 @@
+[
+  {
+    "doc_id": "DOC-0056",
+    "text": "We've revised the master service agreement with Horizon Facilities, effective 30-Jan-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0096",
+    "text": "Our bank statement shows a debit of INR 143,453.15 on 10-Jan-2026 that doesn't tie to any GL entry for Deccan Traders. Can finance ops investigate?",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 143453.15
+  },
+  {
+    "doc_id": "DOC-0099",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0023",
+    "text": "There's a mismatch on Bright Logistics's invoice INV-11309 \u2014 billed INR 65,576.83 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 65576.83
+  },
+  {
+    "doc_id": "DOC-0037",
+    "text": "Horizon Facilities invoice INV-12298 for INR 199,523.40 paid successfully on 13-Feb-2026. Attaching the remittance advice for your files.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 199523.4
+  },
+  {
+    "doc_id": "DOC-0090",
+    "text": "Our bank statement shows a debit of INR 317,558.43 on 16-Feb-2026 that doesn't tie to any GL entry for Falcon IT Solutions. Can finance ops investigate?",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": 317558.43
+  },
+  {
+    "doc_id": "DOC-0106",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0068",
+    "text": "Please note the updated payment terms with Alpha Supplies Ltd effective 19-May-2026 \u2014 net terms have changed from 30 to 45 days.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0032",
+    "text": "This confirms payment of INR 209,005.26 has been processed to Everest Consulting against invoice INV-15411 on 01-Apr-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Everest Consulting",
+    "true_amount": 209005.26
+  },
+  {
+    "doc_id": "DOC-0020",
+    "text": "Flagging invoice INV-57449 from Falcon IT Solutions: the amount INR 56,906.48 doesn't match the agreed contract rate. Requesting a credit note.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": 56906.48
+  },
+  {
+    "doc_id": "DOC-0004",
+    "text": "Hi team, we received invoice INV-53604 from Global Print Co for INR 250,485.13, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Global Print Co",
+    "true_amount": 250485.13
+  },
+  {
+    "doc_id": "DOC-0116",
+    "text": "Can you share the latest vendor master list? We need to onboard a new supplier this quarter.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0091",
+    "text": "GL entry for Deccan Traders shows INR 217,407.46 but the bank statement for 12-Mar-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 217407.46
+  },
+  {
+    "doc_id": "DOC-0038",
+    "text": "Payment reference for Cognizant Business Services, invoice INV-58469, amount INR 394,003.76, has been settled as of 14-Jan-2026. Please update your records.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 394003.76
+  },
+  {
+    "doc_id": "DOC-0044",
+    "text": "Falcon IT Solutions invoice INV-16730 for INR 113,038.18 paid successfully on 16-Jan-2026. Attaching the remittance advice for your files.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": 113038.18
+  },
+  {
+    "doc_id": "DOC-0019",
+    "text": "There's a mismatch on Global Print Co's invoice INV-56624 \u2014 billed INR 199,060.49 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Global Print Co",
+    "true_amount": 199060.49
+  },
+  {
+    "doc_id": "DOC-0080",
+    "text": "Our bank statement shows a debit of INR 347,708.90 on 18-Apr-2026 that doesn't tie to any GL entry for Alpha Supplies Ltd. Can finance ops investigate?",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 347708.9
+  },
+  {
+    "doc_id": "DOC-0107",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0064",
+    "text": "Please note the updated payment terms with Falcon IT Solutions effective 10-Mar-2026 \u2014 net terms have changed from 30 to 45 days.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0031",
+    "text": "Payment reference for Horizon Facilities, invoice INV-86075, amount INR 151,432.07, has been settled as of 12-Apr-2026. Please update your records.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 151432.07
+  },
+  {
+    "doc_id": "DOC-0036",
+    "text": "This confirms payment of INR 387,152.62 has been processed to Deccan Traders against invoice INV-88614 on 28-May-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 387152.62
+  },
+  {
+    "doc_id": "DOC-0070",
+    "text": "We've revised the master service agreement with Falcon IT Solutions, effective 02-Feb-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0057",
+    "text": "We've revised the master service agreement with Cognizant Business Services, effective 23-Feb-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0002",
+    "text": "Hi team, we received invoice INV-98764 from Deccan Traders for INR 350,348.13, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 350348.13
+  },
+  {
+    "doc_id": "DOC-0026",
+    "text": "This confirms payment of INR 108,110.01 has been processed to Deccan Traders against invoice INV-68378 on 29-Jan-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 108110.01
+  },
+  {
+    "doc_id": "DOC-0030",
+    "text": "This confirms payment of INR 13,933.56 has been processed to Alpha Supplies Ltd against invoice INV-39027 on 11-Jan-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 13933.56
+  },
+  {
+    "doc_id": "DOC-0079",
+    "text": "GL entry for Global Print Co shows INR 268,034.42 but the bank statement for 12-May-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Global Print Co",
+    "true_amount": 268034.42
+  },
+  {
+    "doc_id": "DOC-0005",
+    "text": "Hi team, we received invoice INV-35062 from Alpha Supplies Ltd for INR 380,854.76, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 380854.76
+  },
+  {
+    "doc_id": "DOC-0115",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0050",
+    "text": "We've revised the master service agreement with Bright Logistics, effective 29-May-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Bright Logistics",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0055",
+    "text": "We've revised the master service agreement with Bright Logistics, effective 13-Apr-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Bright Logistics",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0042",
+    "text": "Payment reference for Falcon IT Solutions, invoice INV-60665, amount INR 354,261.94, has been settled as of 01-Feb-2026. Please update your records.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": 354261.94
+  },
+  {
+    "doc_id": "DOC-0035",
+    "text": "This confirms payment of INR 242,107.74 has been processed to Bright Logistics against invoice INV-42581 on 19-Feb-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 242107.74
+  },
+  {
+    "doc_id": "DOC-0119",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0065",
+    "text": "Contract amendment for Global Print Co approved: unit pricing revised effective 05-Apr-2026. Update the vendor master accordingly.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Global Print Co",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0022",
+    "text": "There's a mismatch on Global Print Co's invoice INV-47621 \u2014 billed INR 361,451.25 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Global Print Co",
+    "true_amount": 361451.25
+  },
+  {
+    "doc_id": "DOC-0078",
+    "text": "Our bank statement shows a debit of INR 46,197.94 on 22-Apr-2026 that doesn't tie to any GL entry for Alpha Supplies Ltd. Can finance ops investigate?",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 46197.94
+  },
+  {
+    "doc_id": "DOC-0054",
+    "text": "We've revised the master service agreement with Global Print Co, effective 28-Mar-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Global Print Co",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0114",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0010",
+    "text": "There's a mismatch on Global Print Co's invoice INV-30868 \u2014 billed INR 425,399.89 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Global Print Co",
+    "true_amount": 425399.89
+  },
+  {
+    "doc_id": "DOC-0109",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0067",
+    "text": "Contract amendment for Alpha Supplies Ltd approved: unit pricing revised effective 27-May-2026. Update the vendor master accordingly.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0025",
+    "text": "Payment reference for Everest Consulting, invoice INV-81147, amount INR 263,985.34, has been settled as of 26-Jan-2026. Please update your records.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Everest Consulting",
+    "true_amount": 263985.34
+  },
+  {
+    "doc_id": "DOC-0045",
+    "text": "Payment reference for Deccan Traders, invoice INV-81379, amount INR 250,585.41, has been settled as of 09-Feb-2026. Please update your records.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 250585.41
+  },
+  {
+    "doc_id": "DOC-0076",
+    "text": "There's an unmatched transaction in the 28-Apr-2026 bank feed for INR 274,513.55, possibly related to Horizon Facilities. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 274513.55
+  },
+  {
+    "doc_id": "DOC-0059",
+    "text": "Please note the updated payment terms with Bright Logistics effective 24-May-2026 \u2014 net terms have changed from 30 to 45 days.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Bright Logistics",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0008",
+    "text": "Hi team, we received invoice INV-81951 from Cognizant Business Services for INR 376,673.43, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 376673.43
+  },
+  {
+    "doc_id": "DOC-0012",
+    "text": "Hi team, we received invoice INV-41807 from Alpha Supplies Ltd for INR 309,399.91, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 309399.91
+  },
+  {
+    "doc_id": "DOC-0095",
+    "text": "There's an unmatched transaction in the 23-Feb-2026 bank feed for INR 412,414.38, possibly related to Horizon Facilities. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 412414.38
+  },
+  {
+    "doc_id": "DOC-0071",
+    "text": "Contract amendment for Cognizant Business Services approved: unit pricing revised effective 31-Mar-2026. Update the vendor master accordingly.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0063",
+    "text": "We've revised the master service agreement with Falcon IT Solutions, effective 03-Apr-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0018",
+    "text": "Hi team, we received invoice INV-68881 from Deccan Traders for INR 474,400.92, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 474400.92
+  },
+  {
+    "doc_id": "DOC-0089",
+    "text": "There's an unmatched transaction in the 22-May-2026 bank feed for INR 163,460.40, possibly related to Bright Logistics. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 163460.4
+  },
+  {
+    "doc_id": "DOC-0082",
+    "text": "GL entry for Cognizant Business Services shows INR 80,819.59 but the bank statement for 17-Feb-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 80819.59
+  },
+  {
+    "doc_id": "DOC-0113",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0075",
+    "text": "GL entry for Horizon Facilities shows INR 120,793.00 but the bank statement for 27-May-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 120793.0
+  },
+  {
+    "doc_id": "DOC-0006",
+    "text": "Hi team, we received invoice INV-61682 from Everest Consulting for INR 438,502.48, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Everest Consulting",
+    "true_amount": 438502.48
+  },
+  {
+    "doc_id": "DOC-0102",
+    "text": "Can you share the latest vendor master list? We need to onboard a new supplier this quarter.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0093",
+    "text": "There's an unmatched transaction in the 09-Apr-2026 bank feed for INR 406,548.90, possibly related to Falcon IT Solutions. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": 406548.9
+  },
+  {
+    "doc_id": "DOC-0052",
+    "text": "Please note the updated payment terms with Global Print Co effective 15-Mar-2026 \u2014 net terms have changed from 30 to 45 days.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Global Print Co",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0049",
+    "text": "Contract amendment for Alpha Supplies Ltd approved: unit pricing revised effective 17-Mar-2026. Update the vendor master accordingly.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0029",
+    "text": "Payment reference for Falcon IT Solutions, invoice INV-85648, amount INR 346,808.28, has been settled as of 08-Jan-2026. Please update your records.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": 346808.28
+  },
+  {
+    "doc_id": "DOC-0104",
+    "text": "Can you share the latest vendor master list? We need to onboard a new supplier this quarter.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0061",
+    "text": "Please note the updated payment terms with Cognizant Business Services effective 05-Mar-2026 \u2014 net terms have changed from 30 to 45 days.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0077",
+    "text": "There's an unmatched transaction in the 14-Feb-2026 bank feed for INR 210,273.03, possibly related to Cognizant Business Services. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 210273.03
+  },
+  {
+    "doc_id": "DOC-0027",
+    "text": "This confirms payment of INR 339,319.23 has been processed to Cognizant Business Services against invoice INV-78649 on 02-Jan-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 339319.23
+  },
+  {
+    "doc_id": "DOC-0118",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0066",
+    "text": "Contract amendment for Alpha Supplies Ltd approved: unit pricing revised effective 16-May-2026. Update the vendor master accordingly.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0111",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0103",
+    "text": "Can you share the latest vendor master list? We need to onboard a new supplier this quarter.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0072",
+    "text": "Please note the updated payment terms with Global Print Co effective 01-Feb-2026 \u2014 net terms have changed from 30 to 45 days.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Global Print Co",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0088",
+    "text": "GL entry for Everest Consulting shows INR 27,056.32 but the bank statement for 02-Mar-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Everest Consulting",
+    "true_amount": 27056.32
+  },
+  {
+    "doc_id": "DOC-0110",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0047",
+    "text": "Alpha Supplies Ltd invoice INV-10613 for INR 81,095.47 paid successfully on 10-May-2026. Attaching the remittance advice for your files.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 81095.47
+  },
+  {
+    "doc_id": "DOC-0060",
+    "text": "We've revised the master service agreement with Cognizant Business Services, effective 04-Apr-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0105",
+    "text": "Can you share the latest vendor master list? We need to onboard a new supplier this quarter.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0011",
+    "text": "Hi team, we received invoice INV-76976 from Global Print Co for INR 45,737.97, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Global Print Co",
+    "true_amount": 45737.97
+  },
+  {
+    "doc_id": "DOC-0094",
+    "text": "GL entry for Everest Consulting shows INR 6,732.80 but the bank statement for 28-Apr-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Everest Consulting",
+    "true_amount": 6732.8
+  },
+  {
+    "doc_id": "DOC-0083",
+    "text": "GL entry for Horizon Facilities shows INR 488,401.82 but the bank statement for 16-Apr-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 488401.82
+  },
+  {
+    "doc_id": "DOC-0028",
+    "text": "Bright Logistics invoice INV-92980 for INR 22,375.98 paid successfully on 01-May-2026. Attaching the remittance advice for your files.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 22375.98
+  },
+  {
+    "doc_id": "DOC-0039",
+    "text": "Horizon Facilities invoice INV-47378 for INR 311,194.90 paid successfully on 17-Mar-2026. Attaching the remittance advice for your files.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 311194.9
+  },
+  {
+    "doc_id": "DOC-0086",
+    "text": "Our bank statement shows a debit of INR 436,170.99 on 28-Feb-2026 that doesn't tie to any GL entry for Deccan Traders. Can finance ops investigate?",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 436170.99
+  },
+  {
+    "doc_id": "DOC-0033",
+    "text": "This confirms payment of INR 234,085.47 has been processed to Horizon Facilities against invoice INV-34281 on 15-Jan-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 234085.47
+  },
+  {
+    "doc_id": "DOC-0021",
+    "text": "There's a mismatch on Bright Logistics's invoice INV-81887 \u2014 billed INR 190,562.24 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 190562.24
+  },
+  {
+    "doc_id": "DOC-0053",
+    "text": "We've revised the master service agreement with Everest Consulting, effective 19-Feb-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Everest Consulting",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0101",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0085",
+    "text": "Our bank statement shows a debit of INR 100,101.12 on 24-May-2026 that doesn't tie to any GL entry for Deccan Traders. Can finance ops investigate?",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 100101.12
+  },
+  {
+    "doc_id": "DOC-0058",
+    "text": "Contract amendment for Deccan Traders approved: unit pricing revised effective 14-May-2026. Update the vendor master accordingly.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Deccan Traders",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0046",
+    "text": "Payment reference for Bright Logistics, invoice INV-59091, amount INR 174,275.13, has been settled as of 26-Jan-2026. Please update your records.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 174275.13
+  },
+  {
+    "doc_id": "DOC-0015",
+    "text": "There's a mismatch on Everest Consulting's invoice INV-66526 \u2014 billed INR 410,941.78 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Everest Consulting",
+    "true_amount": 410941.78
+  },
+  {
+    "doc_id": "DOC-0073",
+    "text": "There's an unmatched transaction in the 11-Mar-2026 bank feed for INR 453,013.09, possibly related to Cognizant Business Services. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 453013.09
+  },
+  {
+    "doc_id": "DOC-0112",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0069",
+    "text": "We've revised the master service agreement with Bright Logistics, effective 03-Apr-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Bright Logistics",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0043",
+    "text": "This confirms payment of INR 48,725.76 has been processed to Global Print Co against invoice INV-50977 on 24-Feb-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Global Print Co",
+    "true_amount": 48725.76
+  },
+  {
+    "doc_id": "DOC-0108",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0001",
+    "text": "There's a mismatch on Horizon Facilities's invoice INV-81480 \u2014 billed INR 341,521.88 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 341521.88
+  },
+  {
+    "doc_id": "DOC-0097",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0084",
+    "text": "There's an unmatched transaction in the 03-Jan-2026 bank feed for INR 294,674.63, possibly related to Falcon IT Solutions. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": 294674.63
+  },
+  {
+    "doc_id": "DOC-0074",
+    "text": "GL entry for Horizon Facilities shows INR 444,304.32 but the bank statement for 17-Feb-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 444304.32
+  },
+  {
+    "doc_id": "DOC-0051",
+    "text": "We've revised the master service agreement with Everest Consulting, effective 05-May-2026. Updated pricing applies to all POs raised after this date.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Everest Consulting",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0098",
+    "text": "Can you share the latest vendor master list? We need to onboard a new supplier this quarter.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0087",
+    "text": "GL entry for Bright Logistics shows INR 318,595.03 but the bank statement for 11-Jan-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 318595.03
+  },
+  {
+    "doc_id": "DOC-0024",
+    "text": "Flagging invoice INV-76908 from Global Print Co: the amount INR 387,007.55 doesn't match the agreed contract rate. Requesting a credit note.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Global Print Co",
+    "true_amount": 387007.55
+  },
+  {
+    "doc_id": "DOC-0009",
+    "text": "Hi team, we received invoice INV-66173 from Bright Logistics for INR 274,462.34, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 274462.34
+  },
+  {
+    "doc_id": "DOC-0003",
+    "text": "Flagging invoice INV-48316 from Horizon Facilities: the amount INR 413,054.47 doesn't match the agreed contract rate. Requesting a credit note.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 413054.47
+  },
+  {
+    "doc_id": "DOC-0120",
+    "text": "Requesting a status update on the Q2 audit findings review \u2014 any timeline update would help.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0007",
+    "text": "Hi team, we received invoice INV-82995 from Cognizant Business Services for INR 149,915.01, but our PO only authorized a lower amount. Can someone review this discrepancy before we release payment?",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 149915.01
+  },
+  {
+    "doc_id": "DOC-0062",
+    "text": "Please note the updated payment terms with Falcon IT Solutions effective 02-May-2026 \u2014 net terms have changed from 30 to 45 days.",
+    "true_label": "Contract Amendment",
+    "true_vendor": "Falcon IT Solutions",
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0040",
+    "text": "This confirms payment of INR 62,157.42 has been processed to Bright Logistics against invoice INV-14050 on 25-Apr-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 62157.42
+  },
+  {
+    "doc_id": "DOC-0034",
+    "text": "Global Print Co invoice INV-60819 for INR 6,039.75 paid successfully on 12-Apr-2026. Attaching the remittance advice for your files.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Global Print Co",
+    "true_amount": 6039.75
+  },
+  {
+    "doc_id": "DOC-0041",
+    "text": "Alpha Supplies Ltd invoice INV-86277 for INR 59,686.56 paid successfully on 08-Jan-2026. Attaching the remittance advice for your files.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 59686.56
+  },
+  {
+    "doc_id": "DOC-0013",
+    "text": "There's a mismatch on Horizon Facilities's invoice INV-53041 \u2014 billed INR 384,800.11 but the delivered quantity was short. Please hold payment pending review.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 384800.11
+  },
+  {
+    "doc_id": "DOC-0092",
+    "text": "GL entry for Bright Logistics shows INR 202,480.33 but the bank statement for 24-Mar-2026 reflects a different figure. Please reconcile.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Bright Logistics",
+    "true_amount": 202480.33
+  },
+  {
+    "doc_id": "DOC-0017",
+    "text": "Flagging invoice INV-67184 from Cognizant Business Services: the amount INR 319,956.36 doesn't match the agreed contract rate. Requesting a credit note.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Cognizant Business Services",
+    "true_amount": 319956.36
+  },
+  {
+    "doc_id": "DOC-0117",
+    "text": "What's the current approval threshold for procurement in the Operations department?",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0048",
+    "text": "This confirms payment of INR 449,415.21 has been processed to Deccan Traders against invoice INV-19886 on 22-Apr-2026.",
+    "true_label": "Payment Confirmation",
+    "true_vendor": "Deccan Traders",
+    "true_amount": 449415.21
+  },
+  {
+    "doc_id": "DOC-0016",
+    "text": "Flagging invoice INV-57861 from Horizon Facilities: the amount INR 300,471.60 doesn't match the agreed contract rate. Requesting a credit note.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Horizon Facilities",
+    "true_amount": 300471.6
+  },
+  {
+    "doc_id": "DOC-0100",
+    "text": "Can you share the latest vendor master list? We need to onboard a new supplier this quarter.",
+    "true_label": "General Inquiry",
+    "true_vendor": null,
+    "true_amount": null
+  },
+  {
+    "doc_id": "DOC-0081",
+    "text": "There's an unmatched transaction in the 22-May-2026 bank feed for INR 299,110.97, possibly related to Global Print Co. Requesting reconciliation support.",
+    "true_label": "Reconciliation Query",
+    "true_vendor": "Global Print Co",
+    "true_amount": 299110.97
+  },
+  {
+    "doc_id": "DOC-0014",
+    "text": "Flagging invoice INV-93225 from Alpha Supplies Ltd: the amount INR 350,936.09 doesn't match the agreed contract rate. Requesting a credit note.",
+    "true_label": "Invoice Dispute",
+    "true_vendor": "Alpha Supplies Ltd",
+    "true_amount": 350936.09
+  }
+]

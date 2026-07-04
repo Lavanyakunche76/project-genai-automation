@@ -1,0 +1,12 @@
+{
+  "mode": "MOCK",
+  "total_documents": 120,
+  "overall_accuracy": 1.0,
+  "per_category_accuracy": {
+    "Contract Amendment": 1.0,
+    "General Inquiry": 1.0,
+    "Invoice Dispute": 1.0,
+    "Payment Confirmation": 1.0,
+    "Reconciliation Query": 1.0
+  }
+}

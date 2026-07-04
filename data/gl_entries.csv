@@ -1,0 +1,301 @@
+gl_id,vendor,amount,entry_date,account
+1,Everest Consulting,127501.16,2026-01-19,Accounts Payable
+2,Alpha Supplies Ltd,230823.63,2026-03-01,Accounts Payable
+3,Deccan Traders,270202.15,2026-03-30,Accounts Payable
+4,Bright Logistics,208692.89,2026-01-03,Accounts Payable
+5,Alpha Supplies Ltd,142337.35,2026-04-02,Accounts Payable
+6,Everest Consulting,213927.46,2026-02-25,Accounts Payable
+7,Everest Consulting,276137.85,2026-03-29,Accounts Payable
+8,Bright Logistics,296361.59,2026-02-12,Accounts Payable
+9,Falcon IT Solutions,79955.14,2026-01-08,Accounts Payable
+10,Everest Consulting,221702.63,2026-05-08,Accounts Payable
+11,Horizon Facilities,39919.36,2026-02-22,Accounts Payable
+12,Cognizant Business Services,33731.84,2026-04-08,Accounts Payable
+13,Everest Consulting,82608.63,2026-05-30,Accounts Payable
+14,Bright Logistics,183736.49,2026-05-20,Accounts Payable
+15,Global Print Co,266299.55,2026-05-29,Accounts Payable
+16,Global Print Co,293654.84,2026-05-24,Accounts Payable
+17,Falcon IT Solutions,178214.31,2026-03-24,Accounts Payable
+18,Falcon IT Solutions,68052.06,2026-01-27,Accounts Payable
+19,Horizon Facilities,268383.63,2026-02-22,Accounts Payable
+20,Deccan Traders,292216.63,2026-04-13,Accounts Payable
+21,Bright Logistics,234987.69,2026-02-21,Accounts Payable
+22,Global Print Co,82176.15,2026-04-25,Accounts Payable
+23,Everest Consulting,203880.31,2026-05-12,Accounts Payable
+24,Everest Consulting,162049.87,2026-01-13,Accounts Payable
+25,Cognizant Business Services,80263.14,2026-04-08,Accounts Payable
+26,Everest Consulting,64156.91,2026-05-20,Accounts Payable
+27,Bright Logistics,40264.12,2026-01-11,Accounts Payable
+28,Alpha Supplies Ltd,199553.45,2026-02-09,Accounts Payable
+29,Alpha Supplies Ltd,20530.01,2026-01-08,Accounts Payable
+30,Deccan Traders,78014.73,2026-04-04,Accounts Payable
+31,Global Print Co,284642.1,2026-02-19,Accounts Payable
+32,Deccan Traders,299732.56,2026-01-23,Accounts Payable
+33,Cognizant Business Services,53652.83,2026-01-09,Accounts Payable
+34,Global Print Co,69968.6,2026-05-03,Accounts Payable
+35,Global Print Co,39976.32,2026-03-19,Accounts Payable
+36,Horizon Facilities,172775.04,2026-05-25,Accounts Payable
+37,Deccan Traders,62385.82,2026-01-12,Accounts Payable
+38,Bright Logistics,213620.07,2026-03-12,Accounts Payable
+39,Falcon IT Solutions,294498.77,2026-03-20,Accounts Payable
+40,Horizon Facilities,54304.43,2026-03-10,Accounts Payable
+41,Cognizant Business Services,27269.36,2026-03-24,Accounts Payable
+42,Alpha Supplies Ltd,169795.52,2026-05-29,Accounts Payable
+43,Horizon Facilities,49817.88,2026-03-29,Accounts Payable
+44,Falcon IT Solutions,238812.56,2026-02-07,Accounts Payable
+45,Everest Consulting,86697.83,2026-03-05,Accounts Payable
+46,Everest Consulting,15832.78,2026-04-08,Accounts Payable
+47,Global Print Co,125027.73,2026-03-10,Accounts Payable
+48,Bright Logistics,54165.5,2026-01-14,Accounts Payable
+49,Global Print Co,278611.93,2026-04-24,Accounts Payable
+50,Alpha Supplies Ltd,157281.82,2026-01-08,Accounts Payable
+51,Falcon IT Solutions,105567.82,2026-04-21,Accounts Payable
+52,Everest Consulting,127779.7,2026-03-11,Accounts Payable
+53,Alpha Supplies Ltd,22831.45,2026-05-12,Accounts Payable
+54,Everest Consulting,136449.48,2026-03-05,Accounts Payable
+55,Deccan Traders,151779.24,2026-01-23,Accounts Payable
+56,Deccan Traders,68071.71,2026-03-16,Accounts Payable
+57,Global Print Co,138265.52,2026-01-15,Accounts Payable
+58,Bright Logistics,169099.79,2026-04-28,Accounts Payable
+59,Falcon IT Solutions,285654.18,2026-04-20,Accounts Payable
+60,Horizon Facilities,67246.66,2026-04-26,Accounts Payable
+61,Global Print Co,151135.11,2026-04-16,Accounts Payable
+62,Everest Consulting,145081.09,2026-02-27,Accounts Payable
+63,Cognizant Business Services,75974.54,2026-05-07,Accounts Payable
+64,Global Print Co,71385.63,2026-01-26,Accounts Payable
+65,Deccan Traders,30655.89,2026-03-20,Accounts Payable
+66,Everest Consulting,153806.21,2026-01-31,Accounts Payable
+67,Falcon IT Solutions,82696.01,2026-05-19,Accounts Payable
+68,Bright Logistics,193659.98,2026-03-19,Accounts Payable
+69,Global Print Co,76336.98,2026-03-02,Accounts Payable
+70,Alpha Supplies Ltd,190956.79,2026-02-21,Accounts Payable
+71,Bright Logistics,288239.2,2026-01-10,Accounts Payable
+72,Bright Logistics,150068.84,2026-05-01,Accounts Payable
+73,Horizon Facilities,284355.53,2026-05-03,Accounts Payable
+74,Falcon IT Solutions,228111.3,2026-04-09,Accounts Payable
+75,Horizon Facilities,214268.28,2026-05-20,Accounts Payable
+76,Deccan Traders,63303.25,2026-05-15,Accounts Payable
+77,Falcon IT Solutions,27864.01,2026-05-24,Accounts Payable
+78,Bright Logistics,193234.01,2026-02-24,Accounts Payable
+79,Deccan Traders,274485.54,2026-01-19,Accounts Payable
+80,Bright Logistics,263852.8,2026-01-02,Accounts Payable
+81,Cognizant Business Services,213141.58,2026-02-16,Accounts Payable
+82,Alpha Supplies Ltd,263138.04,2026-03-24,Accounts Payable
+83,Cognizant Business Services,73331.89,2026-03-17,Accounts Payable
+84,Everest Consulting,261089.58,2026-02-22,Accounts Payable
+85,Global Print Co,284894.53,2026-05-29,Accounts Payable
+86,Bright Logistics,258556.05,2026-01-15,Accounts Payable
+87,Bright Logistics,113109.73,2026-04-16,Accounts Payable
+88,Falcon IT Solutions,212396.31,2026-05-30,Accounts Payable
+89,Alpha Supplies Ltd,133560.94,2026-03-03,Accounts Payable
+90,Horizon Facilities,33751.64,2026-03-19,Accounts Payable
+91,Deccan Traders,24434.71,2026-05-03,Accounts Payable
+92,Bright Logistics,216954.18,2026-02-25,Accounts Payable
+93,Horizon Facilities,296003.95,2026-04-23,Accounts Payable
+94,Everest Consulting,84308.08,2026-04-12,Accounts Payable
+95,Deccan Traders,245914.4,2026-01-11,Accounts Payable
+96,Falcon IT Solutions,113325.1,2026-01-28,Accounts Payable
+97,Horizon Facilities,271165.35,2026-01-06,Accounts Payable
+98,Falcon IT Solutions,27232.44,2026-01-29,Accounts Payable
+99,Global Print Co,52899.79,2026-01-31,Accounts Payable
+100,Deccan Traders,6385.44,2026-04-23,Accounts Payable
+101,Deccan Traders,133728.5,2026-01-08,Accounts Payable
+102,Everest Consulting,238572.02,2026-02-08,Accounts Payable
+103,Global Print Co,29401.65,2026-05-30,Accounts Payable
+104,Falcon IT Solutions,226486.13,2026-05-30,Accounts Payable
+105,Horizon Facilities,68400.04,2026-05-25,Accounts Payable
+106,Horizon Facilities,206764.9,2026-04-06,Accounts Payable
+107,Cognizant Business Services,251398.41,2026-03-06,Accounts Payable
+108,Cognizant Business Services,257516.16,2026-01-28,Accounts Payable
+109,Falcon IT Solutions,186528.23,2026-05-10,Accounts Payable
+110,Alpha Supplies Ltd,195186.89,2026-03-26,Accounts Payable
+111,Deccan Traders,177321.4,2026-02-15,Accounts Payable
+112,Falcon IT Solutions,198686.52,2026-03-12,Accounts Payable
+113,Global Print Co,174269.91,2026-02-22,Accounts Payable
+114,Horizon Facilities,18388.47,2026-04-09,Accounts Payable
+115,Alpha Supplies Ltd,293086.64,2026-01-06,Accounts Payable
+116,Horizon Facilities,222505.87,2026-03-06,Accounts Payable
+117,Global Print Co,180273.01,2026-01-19,Accounts Payable
+118,Global Print Co,189305.62,2026-05-22,Accounts Payable
+119,Alpha Supplies Ltd,34833.46,2026-04-09,Accounts Payable
+120,Deccan Traders,280445.02,2026-03-08,Accounts Payable
+121,Alpha Supplies Ltd,123499.8,2026-05-30,Accounts Payable
+122,Deccan Traders,257649.18,2026-02-03,Accounts Payable
+123,Alpha Supplies Ltd,161955.6,2026-04-24,Accounts Payable
+124,Alpha Supplies Ltd,141389.84,2026-04-10,Accounts Payable
+125,Bright Logistics,150640.27,2026-02-25,Accounts Payable
+126,Alpha Supplies Ltd,5321.32,2026-03-02,Accounts Payable
+127,Deccan Traders,252926.88,2026-02-20,Accounts Payable
+128,Alpha Supplies Ltd,244215.57,2026-02-07,Accounts Payable
+129,Falcon IT Solutions,7887.57,2026-04-19,Accounts Payable
+130,Deccan Traders,272371.09,2026-02-12,Accounts Payable
+131,Deccan Traders,158365.39,2026-04-28,Accounts Payable
+132,Cognizant Business Services,176349.42,2026-05-08,Accounts Payable
+133,Bright Logistics,286953.58,2026-04-02,Accounts Payable
+134,Cognizant Business Services,124672.91,2026-03-11,Accounts Payable
+135,Bright Logistics,151427.93,2026-01-01,Accounts Payable
+136,Bright Logistics,134651.16,2026-02-10,Accounts Payable
+137,Falcon IT Solutions,234292.31,2026-05-02,Accounts Payable
+138,Cognizant Business Services,192454.07,2026-03-09,Accounts Payable
+139,Horizon Facilities,120041.19,2026-03-29,Accounts Payable
+140,Global Print Co,99034.25,2026-05-22,Accounts Payable
+141,Alpha Supplies Ltd,135364.26,2026-05-12,Accounts Payable
+142,Cognizant Business Services,43782.04,2026-05-15,Accounts Payable
+143,Deccan Traders,214073.94,2026-03-11,Accounts Payable
+144,Bright Logistics,109660.09,2026-04-29,Accounts Payable
+145,Falcon IT Solutions,232848.39,2026-03-31,Accounts Payable
+146,Alpha Supplies Ltd,167005.74,2026-04-09,Accounts Payable
+147,Global Print Co,207541.56,2026-02-17,Accounts Payable
+148,Everest Consulting,186897.07,2026-01-22,Accounts Payable
+149,Everest Consulting,154275.34,2026-04-02,Accounts Payable
+150,Horizon Facilities,176670.43,2026-02-22,Accounts Payable
+151,Bright Logistics,169162.71,2026-03-11,Accounts Payable
+152,Bright Logistics,77596.98,2026-03-02,Accounts Payable
+153,Horizon Facilities,202392.87,2026-04-07,Accounts Payable
+154,Horizon Facilities,257344.81,2026-04-21,Accounts Payable
+155,Falcon IT Solutions,23199.7,2026-05-07,Accounts Payable
+156,Cognizant Business Services,277086.03,2026-03-19,Accounts Payable
+157,Everest Consulting,205762.14,2026-04-20,Accounts Payable
+158,Alpha Supplies Ltd,55267.11,2026-03-02,Accounts Payable
+159,Bright Logistics,252926.93,2026-02-15,Accounts Payable
+160,Global Print Co,135130.09,2026-02-09,Accounts Payable
+161,Alpha Supplies Ltd,43051.43,2026-03-29,Accounts Payable
+162,Deccan Traders,38027.92,2026-05-12,Accounts Payable
+163,Global Print Co,150225.81,2026-05-18,Accounts Payable
+164,Falcon IT Solutions,277860.25,2026-03-08,Accounts Payable
+165,Falcon IT Solutions,271523.94,2026-02-21,Accounts Payable
+166,Alpha Supplies Ltd,50431.27,2026-03-04,Accounts Payable
+167,Horizon Facilities,227810.93,2026-01-11,Accounts Payable
+168,Everest Consulting,127310.05,2026-05-20,Accounts Payable
+169,Horizon Facilities,252521.4,2026-05-22,Accounts Payable
+170,Horizon Facilities,22405.55,2026-05-07,Accounts Payable
+171,Global Print Co,6044.13,2026-03-30,Accounts Payable
+172,Deccan Traders,169771.86,2026-05-17,Accounts Payable
+173,Alpha Supplies Ltd,45059.69,2026-03-24,Accounts Payable
+174,Horizon Facilities,25533.81,2026-02-09,Accounts Payable
+175,Deccan Traders,50477.79,2026-03-19,Accounts Payable
+176,Bright Logistics,259000.04,2026-03-13,Accounts Payable
+177,Bright Logistics,135114.83,2026-05-25,Accounts Payable
+178,Horizon Facilities,40820.17,2026-03-04,Accounts Payable
+179,Cognizant Business Services,187800.92,2026-01-27,Accounts Payable
+180,Falcon IT Solutions,228593.07,2026-04-04,Accounts Payable
+181,Bright Logistics,56281.71,2026-02-05,Accounts Payable
+182,Global Print Co,99968.11,2026-03-13,Accounts Payable
+183,Bright Logistics,78721.72,2026-03-13,Accounts Payable
+184,Alpha Supplies Ltd,295679.55,2026-01-31,Accounts Payable
+185,Falcon IT Solutions,174174.21,2026-02-27,Accounts Payable
+186,Falcon IT Solutions,189485.62,2026-03-12,Accounts Payable
+187,Horizon Facilities,100860.67,2026-02-19,Accounts Payable
+188,Everest Consulting,155702.46,2026-03-02,Accounts Payable
+189,Deccan Traders,241474.96,2026-03-15,Accounts Payable
+190,Everest Consulting,113265.89,2026-05-10,Accounts Payable
+191,Falcon IT Solutions,80568.44,2026-03-01,Accounts Payable
+192,Global Print Co,238816.12,2026-04-19,Accounts Payable
+193,Horizon Facilities,228593.11,2026-05-15,Accounts Payable
+194,Cognizant Business Services,20956.24,2026-04-11,Accounts Payable
+195,Falcon IT Solutions,196766.87,2026-04-22,Accounts Payable
+196,Alpha Supplies Ltd,129723.56,2026-03-25,Accounts Payable
+197,Everest Consulting,56311.22,2026-02-28,Accounts Payable
+198,Falcon IT Solutions,258690.1,2026-05-21,Accounts Payable
+199,Deccan Traders,26300.7,2026-02-22,Accounts Payable
+200,Horizon Facilities,117969.43,2026-01-21,Accounts Payable
+201,Horizon Facilities,73738.11,2026-02-12,Accounts Payable
+202,Cognizant Business Services,145475.39,2026-01-17,Accounts Payable
+203,Global Print Co,101639.95,2026-02-05,Accounts Payable
+204,Cognizant Business Services,284031.05,2026-01-22,Accounts Payable
+205,Everest Consulting,49754.04,2026-03-18,Accounts Payable
+206,Falcon IT Solutions,11030.1,2026-05-20,Accounts Payable
+207,Deccan Traders,71434.59,2026-01-02,Accounts Payable
+208,Global Print Co,233595.45,2026-01-12,Accounts Payable
+209,Deccan Traders,136483.25,2026-02-10,Accounts Payable
+210,Everest Consulting,241900.83,2026-03-31,Accounts Payable
+211,Global Print Co,30797.27,2026-05-01,Accounts Payable
+212,Alpha Supplies Ltd,265837.34,2026-05-12,Accounts Payable
+213,Falcon IT Solutions,115181.26,2026-01-19,Accounts Payable
+214,Alpha Supplies Ltd,75130.03,2026-04-16,Accounts Payable
+215,Falcon IT Solutions,11682.22,2026-05-28,Accounts Payable
+216,Global Print Co,46526.59,2026-05-10,Accounts Payable
+217,Everest Consulting,195119.43,2026-01-15,Accounts Payable
+218,Everest Consulting,234100.04,2026-05-07,Accounts Payable
+219,Falcon IT Solutions,179034.47,2026-02-04,Accounts Payable
+220,Cognizant Business Services,297180.66,2026-01-04,Accounts Payable
+221,Falcon IT Solutions,18566.52,2026-01-07,Accounts Payable
+222,Horizon Facilities,29321.37,2026-05-03,Accounts Payable
+223,Everest Consulting,220462.4,2026-01-17,Accounts Payable
+224,Bright Logistics,229175.26,2026-01-23,Accounts Payable
+225,Cognizant Business Services,184433.67,2026-04-23,Accounts Payable
+226,Cognizant Business Services,102026.15,2026-05-24,Accounts Payable
+227,Global Print Co,89747.02,2026-01-01,Accounts Payable
+228,Deccan Traders,262638.88,2026-04-18,Accounts Payable
+229,Cognizant Business Services,159083.57,2026-01-13,Accounts Payable
+230,Bright Logistics,28557.08,2026-02-03,Accounts Payable
+231,Horizon Facilities,291904.83,2026-02-25,Accounts Payable
+232,Falcon IT Solutions,59632.59,2026-05-03,Accounts Payable
+233,Global Print Co,137620.86,2026-03-14,Accounts Payable
+234,Alpha Supplies Ltd,28340.66,2026-03-28,Accounts Payable
+235,Everest Consulting,16553.75,2026-03-04,Accounts Payable
+236,Bright Logistics,213128.83,2026-02-12,Accounts Payable
+237,Alpha Supplies Ltd,293460.12,2026-02-05,Accounts Payable
+238,Everest Consulting,69211.94,2026-01-22,Accounts Payable
+239,Alpha Supplies Ltd,150500.12,2026-03-25,Accounts Payable
+240,Horizon Facilities,207901.99,2026-04-04,Accounts Payable
+241,Horizon Facilities,197319.68,2026-01-26,Accounts Payable
+242,Deccan Traders,50194.78,2026-03-17,Accounts Payable
+243,Horizon Facilities,156636.99,2026-01-18,Accounts Payable
+244,Global Print Co,90639.27,2026-01-24,Accounts Payable
+245,Alpha Supplies Ltd,45262.1,2026-03-15,Accounts Payable
+246,Alpha Supplies Ltd,255619.28,2026-03-24,Accounts Payable
+247,Cognizant Business Services,117451.34,2026-02-19,Accounts Payable
+248,Deccan Traders,185242.54,2026-02-20,Accounts Payable
+249,Deccan Traders,215160.44,2026-05-23,Accounts Payable
+250,Deccan Traders,266382.31,2026-04-22,Accounts Payable
+251,Falcon IT Solutions,296238.28,2026-04-15,Accounts Payable
+252,Deccan Traders,113843.26,2026-04-17,Accounts Payable
+253,Cognizant Business Services,261932.29,2026-04-15,Accounts Payable
+254,Cognizant Business Services,29420.61,2026-05-14,Accounts Payable
+255,Bright Logistics,60899.91,2026-05-20,Accounts Payable
+256,Deccan Traders,164745.08,2026-05-13,Accounts Payable
+257,Cognizant Business Services,28925.22,2026-02-16,Accounts Payable
+258,Falcon IT Solutions,60622.42,2026-01-04,Accounts Payable
+259,Global Print Co,191822.28,2026-02-01,Accounts Payable
+260,Global Print Co,223109.84,2026-03-01,Accounts Payable
+261,Deccan Traders,230516.86,2026-04-12,Accounts Payable
+262,Deccan Traders,191641.81,2026-01-09,Accounts Payable
+263,Deccan Traders,220729.67,2026-02-09,Accounts Payable
+264,Deccan Traders,110410.17,2026-05-17,Accounts Payable
+265,Bright Logistics,19060.52,2026-05-19,Accounts Payable
+266,Everest Consulting,78453.35,2026-03-15,Accounts Payable
+267,Deccan Traders,40452.22,2026-04-09,Accounts Payable
+268,Deccan Traders,266353.32,2026-03-21,Accounts Payable
+269,Global Print Co,265406.16,2026-02-08,Accounts Payable
+270,Cognizant Business Services,116745.61,2026-01-02,Accounts Payable
+271,Falcon IT Solutions,209076.92,2026-05-06,Accounts Payable
+272,Alpha Supplies Ltd,73729.16,2026-02-14,Accounts Payable
+273,Horizon Facilities,43434.18,2026-05-28,Accounts Payable
+274,Cognizant Business Services,117327.39,2026-05-29,Accounts Payable
+275,Cognizant Business Services,28043.33,2026-03-08,Accounts Payable
+276,Global Print Co,235369.91,2026-03-12,Accounts Payable
+277,Deccan Traders,127631.68,2026-04-21,Accounts Payable
+278,Bright Logistics,287280.4,2026-03-23,Accounts Payable
+279,Deccan Traders,72872.15,2026-04-26,Accounts Payable
+280,Falcon IT Solutions,29285.68,2026-03-21,Accounts Payable
+281,Deccan Traders,214421.17,2026-04-04,Accounts Payable
+282,Alpha Supplies Ltd,138697.54,2026-01-15,Accounts Payable
+283,Global Print Co,226647.2,2026-02-12,Accounts Payable
+284,Cognizant Business Services,194317.94,2026-01-12,Accounts Payable
+285,Global Print Co,37141.63,2026-02-05,Accounts Payable
+286,Deccan Traders,87477.36,2026-04-28,Accounts Payable
+287,Horizon Facilities,58135.29,2026-05-21,Accounts Payable
+288,Deccan Traders,183679.51,2026-02-15,Accounts Payable
+289,Everest Consulting,239937.43,2026-04-26,Accounts Payable
+290,Bright Logistics,71054.63,2026-04-14,Accounts Payable
+291,Horizon Facilities,206346.25,2026-03-26,Accounts Payable
+292,Horizon Facilities,90619.68,2026-02-13,Accounts Payable
+293,Horizon Facilities,272449.88,2026-03-13,Accounts Payable
+294,Everest Consulting,10806.85,2026-01-15,Accounts Payable
+295,Bright Logistics,196511.2,2026-01-26,Accounts Payable
+296,Cognizant Business Services,244298.42,2026-03-10,Accounts Payable
+297,Bright Logistics,9055.46,2026-05-18,Accounts Payable
+298,Global Print Co,40177.48,2026-03-31,Accounts Payable
+299,Everest Consulting,191831.66,2026-02-05,Accounts Payable
+300,Everest Consulting,256476.23,2026-04-23,Accounts Payable
